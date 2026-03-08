@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para meu amor</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#071a2f;
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+.intro{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+button{
+padding:12px 25px;
+border:none;
+background:#2f6bd9;
+color:white;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+.container{
+max-width:800px;
+margin:auto;
+padding:20px;
+display:none;
+}
+
+.timer{
+font-size:20px;
+margin:20px 0;
+}
+
+.section{
+background:#0d2b4f;
+margin:20px 0;
+border-radius:10px;
+overflow:hidden;
+}
+
+.toggle{
+padding:15px;
+cursor:pointer;
+background:#123b6b;
+font-weight:bold;
+}
+
+.content{
+display:none;
+padding:20px;
+}
+
+.hearts{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+}
+
+.heart{
+position:absolute;
+color:#4aa3ff;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-10vh);}
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+margin-top:20px;
+}
+
+.card{
+background:#2f6bd9;
+padding:15px;
+border-radius:10px;
+cursor:pointer;
+width:120px;
+}
+
+.card:hover{
+background:#4a82e8;
+}
+
+.loveLanguages{
+line-height:1.8;
+margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="intro" id="intro">
+
+<h1>Fiz isso para você 💙</h1>
+
+<button onclick="start()">Começar</button>
+
+</div>
+
+
+<div class="container" id="site">
+
+<h1>Para o meu amor 💙</h1>
+
+<div class="timer" id="timer"></div>
+
+
+<div class="section">
+
+<div class="toggle" onclick="toggle(this)">
+Mensagem para você
+</div>
+
+<div class="content">
+
+<p>
+Meu amor, eu te amo mais que tudo, você é o meu motivo de acordar e pensar
+que posso ter um dia melhor, eu amo cada detalhe seu, você me faz querer viver,
+seu brilho me faz mais feliz, eu te amo demais.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="section">
+
+<div class="toggle" onclick="toggle(this)">
+Nossa música 🎵
+</div>
+
+<div class="content">
+
+<iframe width="100%" height="200"
+src="https://www.youtube.com/embed/4eJFnBH-3iM"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+</div>
+
+</div>
+
+
+<div class="section">
+
+<div class="toggle" onclick="toggle(this)">
+Eu te amo em 50 línguas 💙
+</div>
+
+<div class="content">
+
+<div class="loveLanguages">
+
+I love you<br>
+Te amo<br>
+Je t'aime<br>
+Ich liebe dich<br>
+Ti amo<br>
+Te quiero<br>
+Ik hou van jou<br>
+Eu te amo<br>
+Aishiteru<br>
+Saranghae<br>
+Ya tebya lyublyu<br>
+Kocham cię<br>
+Seni seviyorum<br>
+Ana behibak<br>
+Mi amas<br>
+Volim te<br>
+Jeg elsker dig<br>
+Jeg elsker deg<br>
+Jag älskar dig<br>
+Minä rakastan sinua<br>
+Saya cinta kamu<br>
+Aku cinta kamu<br>
+Mahal kita<br>
+Phom rak khun<br>
+Anh yêu em<br>
+Em yêu anh<br>
+Ngiyakuthanda<br>
+Ek is lief vir jou<br>
+Nakupenda<br>
+Ndiyakuthanda<br>
+Mina rakastan sinua<br>
+Milujem ťa<br>
+Te iubesc<br>
+Obicham te<br>
+Ljubim te<br>
+Volim te puno<br>
+Aloha wau ia ʻoe<br>
+Mo ni fe re<br>
+Ke a go rata<br>
+Ndinokuda<br>
+Kei te aroha au ki a koe<br>
+Miluji tě<br>
+Jeg elsker deg<br>
+Ich hab dich lieb<br>
+Wo ai ni<br>
+Ngo oi nei<br>
+Chan rak khun<br>
+Main tumse pyar karta hoon<br>
+Hum tumse pyar karte hain
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="section">
+
+<div class="toggle" onclick="toggle(this)">
+Cartinhas para você 💌
+</div>
+
+<div class="content">
+
+<p>Clique nas cartinhas:</p>
+
+<div class="cards">
+
+<div class="card" onclick="alert('Minha princesa 💙')">💌</div>
+<div class="card" onclick="alert('Meu amorzinho')">💌</div>
+<div class="card" onclick="alert('Minha vida')">💌</div>
+<div class="card" onclick="alert('Meu neném')">💌</div>
+<div class="card" onclick="alert('Minha rainha')">💌</div>
+<div class="card" onclick="alert('Meu tudo')">💌</div>
+<div class="card" onclick="alert('Minha estrelinha')">💌</div>
+<div class="card" onclick="alert('Minha fofura')">💌</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+function start(){
+
+document.getElementById("intro").style.display="none";
+document.getElementById("site").style.display="block";
+
+}
+
+
+
+function toggle(el){
+
+let content = el.nextElementSibling;
+
+content.style.display =
+content.style.display==="block"
+? "none"
+: "block";
+
+}
+
+
+
+let startDate=new Date("2026-01-21");
+
+function updateTimer(){
+
+let now=new Date();
+
+let diff=now-startDate;
+
+let d=Math.floor(diff/(1000*60*60*24));
+let h=Math.floor(diff/(1000*60*60)%24);
+let m=Math.floor(diff/(1000*60)%60);
+let s=Math.floor(diff/1000%60);
+
+document.getElementById("timer").innerHTML=
+`${d} dias ${h} horas ${m} minutos ${s} segundos juntos 💙`;
+
+}
+
+setInterval(updateTimer,1000);
+
+updateTimer();
+
+
+
+for(let i=0;i<25;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="💙";
+
+heart.style.left=Math.random()*100+"%";
+
+heart.style.fontSize=(15+Math.random()*25)+"px";
+
+heart.style.animationDuration=(4+Math.random()*3)+"s";
+
+document.body.appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>
